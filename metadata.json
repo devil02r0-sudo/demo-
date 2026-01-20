@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gemini Smart Calc",
+  "description": "A high-performance scientific calculator with Gemini-powered AI solving capabilities for complex math and handwritten problems.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
